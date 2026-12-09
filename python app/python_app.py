@@ -48,6 +48,10 @@ while runtime == 1:
             option += 1
         elif choice == ("5"):
             option += 1
+        elif choice == ("6"):
+            option += 1
+        elif choice == ("dev-skip"):
+            option += 1
         else:
             print("try again")
     n3 = 0 
@@ -160,8 +164,18 @@ while runtime == 1:
             print("and her twitter is @grilledpotato18");time.sleep(4)
             print("and you can also find her on threads @askreddit4name");time.sleep(3)
             print("anyway thank you for checking out the credits :D");time.sleep(3)
-    #print("test of restet probaly leave this in under hash tag for further testing");time.sleep(5)
-    try_again = input("would you like to run the program all over again just type yes or no ")
+        #print("test of restet probaly leave this in under hash tag for further testing");time.sleep(5)
+        # dont mind this just a secret option carry on 
+    elif choice == ("6"):
+        print("woah you a secret one option arnt you a smart cookie");time:sleep(1)
+        print("now as a simpleton bot i am im saddly to dumb to know what to do )= ");time.sleep(1)
+        print("however i can tell you about a dev secret with this build of the program (build 5+) if you type dev-skip in the same menu you found me in ");time.sleep(1)
+        print("it will stright away bring you to the restart option skipping having to wait through text and is a fun secret but saddly basicaly useless for non debug use ");time.sleep(1)
+        print("anyway thank you for finding me very epic you now have +10 bragging points");time.sleep(1)
+    elif choice == ("dev-skip"):
+        print("")
+        # debug commands you love to see it 
+    try_again = input("would you like to run the program all over again just type yes or no ");time.sleep(1)
     if try_again == "no":
         print("dang well i hope you enjoyed it and please check out the credit :P ");time.sleep(4)
         #sys.exit is not perminate sense i do plan to add more stuff past first screen and will make a diffrent menu and options for future stuff 
