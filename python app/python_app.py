@@ -2,7 +2,7 @@ runtime = 1
 while runtime == 1:
     import time
     import random
-# dont know if math is needed or not but better safe than sorry
+# dont know if math is needed or not but better safe than sorryy
     import math
     import sys
 # sys is added so i can add an exit for this aplication without using windows X button
@@ -165,9 +165,11 @@ while runtime == 1:
     if try_again == "no":
         print("dang well i hope you enjoyed it and please check out the credit :P ");time.sleep(4)
         #sys.exit is not perminate sense i do plan to add more stuff past first screen and will make a diffrent menu and options for future stuff 
-        sys.exit
+        sys.exit()
     elif try_again == "yes":
-        print("yay we will reset now and i will ask for your name ") 
+        print("yay we will reset now and i will ask for your name ");time.sleep(1)
     else:
-        ("you did not select and option so we are gonna close out of the application hope you had fun :D ")
-        sys.exit
+        ("you did not select and option so we are gonna close out of the application hope you had fun :D ");time.sleep(2)
+        sys.exit()
+        # i forgot to add the () lmao to sys exit so that is why it didint work lol so updated release just for this and also will add a secret hehe
+        # if you see this than your looking through my code whuch means you probaly have found it lol 
