@@ -24,15 +24,15 @@ while runtime == 1:
 
     print("you are gonna get a choice on what you want to do");time.sleep(0.9)
     print("")
-    print("1st, multiply two numbers ")
+    print("1st, multiply two numbers ");time.sleep(0.9)
     print("")
-    print("2nd i can tell you a story =P ")
+    print("2nd i can tell you a story =P ");time.sleep(0.9)
     print("")
-    print("3rd you can guess if its heads or tales")
+    print("3rd you can guess if its heads or tales");time.sleep(0.9)
     print("")
-    print("4th you can make a list ")
+    print("4th you can make a list ");time.sleep(0.9)
     print('')
-    print("5th you can view the credit :D ")
+    print("5th you can view the credit :D ");time.sleep(0.9)
     print(" ")
         # probaly not the best solution for making else not skip but it works and should not cause any promblems
     option = 1
