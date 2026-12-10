@@ -169,7 +169,7 @@ while runtime == 1:
     elif choice == ("6"):
         print(" this is a simple thing i used to do on a ti 84 calculator")
         ball = 0
-        while ball >= 5:
+        while ball <= 5:
             print("0------------------------------------------");time.sleep(0.1)
             print("-0-----------------------------------------");time.sleep(0.1)
             print("--0----------------------------------------");time.sleep(0.1)
