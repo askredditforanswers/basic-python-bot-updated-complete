@@ -24,17 +24,17 @@ while runtime == 1:
 
     print("you are gonna get a choice on what you want to do");time.sleep(0.9)
     print("")
-    print("1st, multiply two numbers ")
+    print("1st, multiply two numbers ");time.sleep(0.9)
     print("")
-    print("2nd i can tell you a story =P ");time.sleep(0.6)
+    print("2nd i can tell you a story =P ");time.sleep(0.9)
     print("")
-    print("3rd you can guess if its heads or tales");time.sleep(0.6)
+    print("3rd you can guess if its heads or tales");time.sleep(0.9)
     print("")
-    print("4th you can make a list ");time.sleep(0.6)
+    print("4th you can make a list ");time.sleep(0.9)
     print('')
-    print("5th you can view the credit :D ");time.sleep(0.6)
+    print("5th you can view the credit :D ");time.sleep(0.9)
     print(" ")
-    print("6th make a ball bounce :D ");time.sleep(0.6)
+    print("6th make a ball bounce :D ");time.sleep(0.9)
     print(" ")
         # probaly not the best solution for making else not skip but it works and should not cause any promblems
     option = 1
@@ -54,9 +54,9 @@ while runtime == 1:
             option += 1
         elif choice == ("dev-skip"):
             option += 1
-       elif choice == ("7"):
-           option += 1
-       else:
+        elif choice == ("7"):
+            option += 1
+        else:
             print("try again")
     n3 = 0 
     answer = 0
@@ -169,8 +169,8 @@ while runtime == 1:
             print("and you can also find her on threads @askreddit4name");time.sleep(3)
             print("anyway thank you for checking out the credits :D");time.sleep(3)
         #print("test of restet probaly leave this in under hash tag for further testing");time.sleep(5)
-        # dont mind this just a secret option carry on
-        elif choice == ("6"):
+        # dont mind this just a secret option carry on 
+    elif choice == ("6"):
         print(" this is a simple thing i used to do on a ti 84 calculator")
         ball = 0
         while ball <= 5:
