@@ -95,7 +95,8 @@ while runtime == 1:
         while num == 0:
             rn = random.randint(1,2)
         # if you want to verify that it works all it does is print so just un hashtag the print(rn)
-        #print(rn)      
+            if dev == 1:
+                print(rn)      
             grn = input("guess the side head or tales ")
             if grn == ("heads"):
                 num += 1
@@ -261,7 +262,7 @@ while runtime == 1:
             print("0------------------------------------------");time.sleep(0.1)
             ball += 1
     elif choice == ("7"):
-        print("woah you a secret one option arnt you a smart cookie");time:sleep(1)
+        print("woah you a secret one option arnt you a smart cookie");time.sleep(1)
         print("now as a simpleton bot i am im saddly to dumb to know what to do )= ");time.sleep(1)
         print("however i can tell you about a dev secret with this build of the program (build 5+) if you type dev-skip in the same menu you found me in ");time.sleep(1)
         print("it will stright away bring you to the restart option skipping having to wait through text and is a fun secret but saddly basicaly useless for non debug use ");time.sleep(1)
