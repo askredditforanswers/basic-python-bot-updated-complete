@@ -93,7 +93,7 @@ while runtime == 1:
         print("")
         print("and trees were wiped out by human so the robot could only wonder what we were truely like");time.sleep(2.5)
         print("")
-    # option 3 has been the most chalenging in the sense that i havint looked anything up its my brain only but this has taken the longest
+    # option 3 has been the most chalenging in the sense that i havint looked anything up its my brain only but this has taken the longest - probaly the 2nd build
     elif choice == ("3"):
         num = 0
         object1 = "you shouldit see this"
