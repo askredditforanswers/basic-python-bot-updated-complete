@@ -1,7 +1,10 @@
 runtime = 1
+dev = 0
 while runtime == 1:
     import time
     import random
+    #if dev == 1: # it works :D
+        #print("woah this actually works and could be really cool for features");time.sleep(2)
 # dont know if math is needed or not but better safe than sorryy
     import math
     import sys
@@ -17,6 +20,10 @@ while runtime == 1:
             print(" ")
             print("gfys")
             print("")
+        elif name == "meow":
+            print("hello miss welcome to your program");time.sleep(0.8)
+            dev += 1
+            start += 1
         else:
             print(" ")
             start += 1
@@ -34,6 +41,11 @@ while runtime == 1:
     print('')
     print("5th you can view the credit :D ");time.sleep(0.9)
     print(" ")
+    print("6th you can have a ball bounce around")
+    print(" ")
+    if dev == 1:
+        print("dev tool 1: dev-skip")
+        print("")
         # probaly not the best solution for making else not skip but it works and should not cause any promblems
     option = 1
     while option == 1:
@@ -50,7 +62,9 @@ while runtime == 1:
             option += 1
         elif choice == ("6"):
             option += 1
-        elif choice == ("dev-skip"):
+        elif choice == ("dev-skip") and dev == 1:
+            option += 1
+        elif choice == ("7"):
             option += 1
         else:
             print("try again")
@@ -168,8 +182,9 @@ while runtime == 1:
         # dont mind this just a secret option carry on 
     elif choice == ("6"):
         print(" this is a simple thing i used to do on a ti 84 calculator")
+        # very simple ball bounce 
         ball = 0
-        while ball <= 5:
+        while ball <= 3:
             print("0------------------------------------------");time.sleep(0.1)
             print("-0-----------------------------------------");time.sleep(0.1)
             print("--0----------------------------------------");time.sleep(0.1)
@@ -267,7 +282,7 @@ while runtime == 1:
         # debug commands you love to see it 
     try_again = input("would you like to run the program all over again just type yes or no ");time.sleep(1)
     if try_again == "no":
-        print("dang well i hope you enjoyed it and please check out the credit :P ");time.sleep(4)
+        print("dang well i hope you enjoyed it and please check out the credit :P ");time.sleep(2)
         #sys.exit is not perminate sense i do plan to add more stuff past first screen and will make a diffrent menu and options for future stuff 
         sys.exit()
     elif try_again == "yes":
