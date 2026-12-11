@@ -142,15 +142,15 @@ while runtime == 1:
         l_ori = input("type 1 if you want your list horizontal or type 2 if you want your list vertical ")
         print("");time.sleep(0.6)
         l1 = input("what is your first item on your list ")
-        print('')
+        print('');time.sleep(0.6)
         l2 = input("now what is your second item ")
-        print('')
+        print('');time.sleep(0.6)
         l3 = input("what is your third item :3 ")
-        print("")
+        print("");time.sleep(0.6)
         l4 = input("what is your fourth item ")
-        print("")
+        print("");time.sleep(0.6)
         l5 = input("what is your fith item ")
-        print("")
+        print("");time.sleep(0.6)
         print("now to create your list :D ")
         # l_val is just so the while loop end correctly and l_ori is the orientation on the list and l# is just the number of the list 
         while l_val == 0:
@@ -182,7 +182,7 @@ while runtime == 1:
         # dont mind this just a secret option carry on 
     elif choice == ("6"):
         print(" this is a simple thing i used to do on a ti 84 calculator")
-        # very simple ball bounce 
+        # very simple ball bounce/ now instead it is any word you want it to be :D 
         ball = 0
         bon = input("type what you want to bounce arund it can be a word or phrase ")
         while ball <= 3:
