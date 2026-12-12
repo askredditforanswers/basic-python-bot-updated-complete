@@ -1,7 +1,11 @@
 runtime = 1
+# dev is 
+dev = 0
 while runtime == 1:
     import time
     import random
+    #if dev == 1: # it works :D
+        #print("woah this actually works and could be really cool for features");time.sleep(2)
 # dont know if math is needed or not but better safe than sorryy
     import math
     import sys
@@ -17,11 +21,14 @@ while runtime == 1:
             print(" ")
             print("gfys")
             print("")
+        elif name == "meow":
+            print("hello miss welcome to your program miss or if you a stranger haii welcome to dev-mode");time.sleep(0.8)
+            dev += 1
+            start += 1
         else:
             print(" ")
             start += 1
         print("hello nice to meet you", name , "hope you enjoy this little test of my skill so far");time.sleep(1)
-
     print("you are gonna get a choice on what you want to do");time.sleep(0.9)
     print("")
     print("1st, multiply two numbers ");time.sleep(0.9)
@@ -34,8 +41,11 @@ while runtime == 1:
     print('')
     print("5th you can view the credit :D ");time.sleep(0.9)
     print(" ")
-    print("6th make a ball bounce :D ");time.sleep(0.9)
+    print("6th you can have a ball bounce around")
     print(" ")
+    if dev == 1:
+        print("dev tool 1: dev-skip")
+        print("")
         # probaly not the best solution for making else not skip but it works and should not cause any promblems
     option = 1
     while option == 1:
@@ -52,7 +62,7 @@ while runtime == 1:
             option += 1
         elif choice == ("6"):
             option += 1
-        elif choice == ("dev-skip"):
+        elif choice == ("dev-skip") and dev == 1:
             option += 1
         elif choice == ("7"):
             option += 1
@@ -83,7 +93,7 @@ while runtime == 1:
         print("")
         print("and trees were wiped out by human so the robot could only wonder what we were truely like");time.sleep(2.5)
         print("")
-    # option 3 has been the most chalenging in the sense that i havint looked anything up its my brain only but this has taken the longest
+    # option 3 has been the most chalenging in the sense that i havint looked anything up its my brain only but this has taken the longest - probaly the 2nd build
     elif choice == ("3"):
         num = 0
         object1 = "you shouldit see this"
@@ -95,8 +105,7 @@ while runtime == 1:
         while num == 0:
             rn = random.randint(1,2)
         # if you want to verify that it works all it does is print so just un hashtag the print(rn)
-            if dev == 1:
-                print(rn)      
+        #print(rn)      
             grn = input("guess the side head or tales ")
             if grn == ("heads"):
                 num += 1
@@ -133,15 +142,15 @@ while runtime == 1:
         l_ori = input("type 1 if you want your list horizontal or type 2 if you want your list vertical ")
         print("");time.sleep(0.6)
         l1 = input("what is your first item on your list ")
-        print('')
+        print('');time.sleep(0.6)
         l2 = input("now what is your second item ")
-        print('')
+        print('');time.sleep(0.6)
         l3 = input("what is your third item :3 ")
-        print("")
+        print("");time.sleep(0.6)
         l4 = input("what is your fourth item ")
-        print("")
+        print("");time.sleep(0.6)
         l5 = input("what is your fith item ")
-        print("")
+        print("");time.sleep(0.6)
         print("now to create your list :D ")
         # l_val is just so the while loop end correctly and l_ori is the orientation on the list and l# is just the number of the list 
         while l_val == 0:
@@ -173,96 +182,98 @@ while runtime == 1:
         # dont mind this just a secret option carry on 
     elif choice == ("6"):
         print(" this is a simple thing i used to do on a ti 84 calculator")
+        # very simple ball bounce/ now instead it is any word you want it to be :D 
         ball = 0
+        bon = input("type what you want to bounce arund it can be a word or phrase ")
         while ball <= 3:
-            print("0------------------------------------------");time.sleep(0.1)
-            print("-0-----------------------------------------");time.sleep(0.1)
-            print("--0----------------------------------------");time.sleep(0.1)
-            print("---0---------------------------------------");time.sleep(0.1)
-            print("----0--------------------------------------");time.sleep(0.1)
-            print("-----0-------------------------------------");time.sleep(0.1)
-            print("------0------------------------------------");time.sleep(0.1)
-            print("-------0-----------------------------------");time.sleep(0.1)
-            print("--------0----------------------------------");time.sleep(0.1)
-            print("---------0---------------------------------");time.sleep(0.1)
-            print("----------0--------------------------------");time.sleep(0.1)
-            print("-----------0-------------------------------");time.sleep(0.1)
-            print("------------0------------------------------");time.sleep(0.1)
-            print("-------------0-----------------------------");time.sleep(0.1)
-            print("--------------0----------------------------");time.sleep(0.1)
-            print("---------------0---------------------------");time.sleep(0.1)
-            print("----------------0--------------------------");time.sleep(0.1)
-            print("-----------------0-------------------------");time.sleep(0.1)
-            print("------------------0------------------------");time.sleep(0.1)
-            print("-------------------0-----------------------");time.sleep(0.1)
-            print("--------------------0----------------------");time.sleep(0.1)
-            print("---------------------0---------------------");time.sleep(0.1)
-            print("----------------------0--------------------");time.sleep(0.1)
-            print("-----------------------0-------------------");time.sleep(0.1)
-            print("------------------------0------------------");time.sleep(0.1)
-            print("-------------------------0-----------------");time.sleep(0.1)
-            print("--------------------------0----------------");time.sleep(0.1)
-            print("---------------------------0---------------");time.sleep(0.1)
-            print("----------------------------0--------------");time.sleep(0.1)
-            print("-----------------------------0-------------");time.sleep(0.1)
-            print("------------------------------0------------");time.sleep(0.1)
-            print("-------------------------------0-----------");time.sleep(0.1)
-            print("--------------------------------0----------");time.sleep(0.1)
-            print("---------------------------------0---------");time.sleep(0.1)
-            print("----------------------------------0--------");time.sleep(0.1)
-            print("-----------------------------------0-------");time.sleep(0.1)
-            print("------------------------------------0------");time.sleep(0.1)
-            print("-------------------------------------0-----");time.sleep(0.1)
-            print("--------------------------------------0----");time.sleep(0.1)
-            print("---------------------------------------0---");time.sleep(0.1)
-            print("----------------------------------------0--");time.sleep(0.1)
-            print("-----------------------------------------0-");time.sleep(0.1)
-            print("------------------------------------------0");time.sleep(0.1)
-            print("-----------------------------------------0-");time.sleep(0.1)
-            print("----------------------------------------0--");time.sleep(0.1)
-            print("---------------------------------------0---");time.sleep(0.1)
-            print("--------------------------------------0----");time.sleep(0.1)
-            print("-------------------------------------0-----");time.sleep(0.1)
-            print("------------------------------------0------");time.sleep(0.1)
-            print("-----------------------------------0-------");time.sleep(0.1)
-            print("----------------------------------0--------");time.sleep(0.1)
-            print("---------------------------------0---------");time.sleep(0.1)
-            print("--------------------------------0----------");time.sleep(0.1)
-            print("-------------------------------0-----------");time.sleep(0.1)
-            print("------------------------------0------------");time.sleep(0.1)
-            print("-----------------------------0-------------");time.sleep(0.1)
-            print("----------------------------0--------------");time.sleep(0.1)
-            print("---------------------------0---------------");time.sleep(0.1)
-            print("--------------------------0----------------");time.sleep(0.1)
-            print("-------------------------0-----------------");time.sleep(0.1)
-            print("------------------------0------------------");time.sleep(0.1)
-            print("-----------------------0-------------------");time.sleep(0.1)
-            print("----------------------0--------------------");time.sleep(0.1)
-            print("---------------------0---------------------");time.sleep(0.1)
-            print("--------------------0----------------------");time.sleep(0.1)
-            print("-------------------0-----------------------");time.sleep(0.1)
-            print("------------------0------------------------");time.sleep(0.1)
-            print("-----------------0-------------------------");time.sleep(0.1)
-            print("----------------0--------------------------");time.sleep(0.1)
-            print("---------------0---------------------------");time.sleep(0.1)
-            print("--------------0----------------------------");time.sleep(0.1)
-            print("-------------0-----------------------------");time.sleep(0.1)
-            print("------------0------------------------------");time.sleep(0.1)
-            print("-----------0-------------------------------");time.sleep(0.1)
-            print("----------0--------------------------------");time.sleep(0.1)
-            print("---------0---------------------------------");time.sleep(0.1)
-            print("--------0----------------------------------");time.sleep(0.1)
-            print("-------0-----------------------------------");time.sleep(0.1)
-            print("------0------------------------------------");time.sleep(0.1)
-            print("-----0-------------------------------------");time.sleep(0.1)
-            print("----0--------------------------------------");time.sleep(0.1)
-            print("---0---------------------------------------");time.sleep(0.1)
-            print("--0----------------------------------------");time.sleep(0.1)
-            print("-0-----------------------------------------");time.sleep(0.1)
-            print("0------------------------------------------");time.sleep(0.1)
+            print("",(bon),"------------------------------------------");time.sleep(0.1)
+            print("-",(bon),"-----------------------------------------");time.sleep(0.1)
+            print("--",(bon),"----------------------------------------");time.sleep(0.1)
+            print("---",(bon),"---------------------------------------");time.sleep(0.1)
+            print("----",(bon),"--------------------------------------");time.sleep(0.1)
+            print("-----",(bon),"-------------------------------------");time.sleep(0.1)
+            print("------",(bon),"------------------------------------");time.sleep(0.1)
+            print("-------",(bon),"-----------------------------------");time.sleep(0.1)
+            print("--------",(bon),"----------------------------------");time.sleep(0.1)
+            print("---------",(bon),"---------------------------------");time.sleep(0.1)
+            print("----------",(bon),"--------------------------------");time.sleep(0.1)
+            print("-----------",(bon),"-------------------------------");time.sleep(0.1)
+            print("------------",(bon),"------------------------------");time.sleep(0.1)
+            print("-------------",(bon),"-----------------------------");time.sleep(0.1)
+            print("--------------",(bon),"----------------------------");time.sleep(0.1)
+            print("---------------",(bon),"---------------------------");time.sleep(0.1)
+            print("----------------",(bon),"--------------------------");time.sleep(0.1)
+            print("-----------------",(bon),"-------------------------");time.sleep(0.1)
+            print("------------------",(bon),"------------------------");time.sleep(0.1)
+            print("-------------------",(bon),"-----------------------");time.sleep(0.1)
+            print("--------------------",(bon),"----------------------");time.sleep(0.1)
+            print("---------------------",(bon),"---------------------");time.sleep(0.1)
+            print("----------------------",(bon),"--------------------");time.sleep(0.1)
+            print("-----------------------",(bon),"-------------------");time.sleep(0.1)
+            print("------------------------",(bon),"------------------");time.sleep(0.1)
+            print("-------------------------",(bon),"-----------------");time.sleep(0.1)
+            print("--------------------------",(bon),"----------------");time.sleep(0.1)
+            print("---------------------------",(bon),"---------------");time.sleep(0.1)
+            print("----------------------------",(bon),"--------------");time.sleep(0.1)
+            print("-----------------------------",(bon),"-------------");time.sleep(0.1)
+            print("------------------------------",(bon),"------------");time.sleep(0.1)
+            print("-------------------------------",(bon),"-----------");time.sleep(0.1)
+            print("--------------------------------",(bon),"----------");time.sleep(0.1)
+            print("---------------------------------",(bon),"---------");time.sleep(0.1)
+            print("----------------------------------",(bon),"--------");time.sleep(0.1)
+            print("-----------------------------------",(bon),"-------");time.sleep(0.1)
+            print("------------------------------------",(bon),"------");time.sleep(0.1)
+            print("-------------------------------------",(bon),"-----");time.sleep(0.1)
+            print("--------------------------------------",(bon),"----");time.sleep(0.1)
+            print("---------------------------------------",(bon),"---");time.sleep(0.1)
+            print("----------------------------------------",(bon),"--");time.sleep(0.1)
+            print("-----------------------------------------",(bon),"-");time.sleep(0.1)
+            print("------------------------------------------",(bon),"");time.sleep(0.1)
+            print("-----------------------------------------",(bon),"-");time.sleep(0.1)
+            print("----------------------------------------",(bon),"--");time.sleep(0.1)
+            print("---------------------------------------",(bon),"---");time.sleep(0.1)
+            print("--------------------------------------",(bon),"----");time.sleep(0.1)
+            print("-------------------------------------",(bon),"-----");time.sleep(0.1)
+            print("------------------------------------",(bon),"------");time.sleep(0.1)
+            print("-----------------------------------",(bon),"-------");time.sleep(0.1)
+            print("----------------------------------",(bon),"--------");time.sleep(0.1)
+            print("---------------------------------",(bon),"---------");time.sleep(0.1)
+            print("--------------------------------",(bon),"----------");time.sleep(0.1)
+            print("-------------------------------",(bon),"-----------");time.sleep(0.1)
+            print("------------------------------",(bon),"------------");time.sleep(0.1)
+            print("-----------------------------",(bon),"-------------");time.sleep(0.1)
+            print("----------------------------",(bon),"--------------");time.sleep(0.1)
+            print("---------------------------",(bon),"---------------");time.sleep(0.1)
+            print("--------------------------",(bon),"----------------");time.sleep(0.1)
+            print("-------------------------",(bon),"-----------------");time.sleep(0.1)
+            print("------------------------",(bon),"------------------");time.sleep(0.1)
+            print("-----------------------",(bon),"-------------------");time.sleep(0.1)
+            print("----------------------",(bon),"--------------------");time.sleep(0.1)
+            print("---------------------",(bon),"---------------------");time.sleep(0.1)
+            print("--------------------",(bon),"----------------------");time.sleep(0.1)
+            print("-------------------",(bon),"-----------------------");time.sleep(0.1)
+            print("------------------",(bon),"------------------------");time.sleep(0.1)
+            print("-----------------",(bon),"-------------------------");time.sleep(0.1)
+            print("----------------",(bon),"--------------------------");time.sleep(0.1)
+            print("---------------",(bon),"---------------------------");time.sleep(0.1)
+            print("--------------",(bon),"----------------------------");time.sleep(0.1)
+            print("-------------",(bon),"-----------------------------");time.sleep(0.1)
+            print("------------",(bon),"------------------------------");time.sleep(0.1)
+            print("-----------",(bon),"-------------------------------");time.sleep(0.1)
+            print("----------",(bon),"--------------------------------");time.sleep(0.1)
+            print("---------",(bon),"---------------------------------");time.sleep(0.1)
+            print("--------",(bon),"----------------------------------");time.sleep(0.1)
+            print("-------",(bon),"-----------------------------------");time.sleep(0.1)
+            print("------",(bon),"------------------------------------");time.sleep(0.1)
+            print("-----",(bon),"-------------------------------------");time.sleep(0.1)
+            print("----",(bon),"--------------------------------------");time.sleep(0.1)
+            print("---",(bon),"---------------------------------------");time.sleep(0.1)
+            print("--",(bon),"----------------------------------------");time.sleep(0.1)
+            print("-",(bon),"-----------------------------------------");time.sleep(0.1)
+            print("",(bon),"------------------------------------------");time.sleep(0.1)
             ball += 1
     elif choice == ("7"):
-        print("woah you a secret one option arnt you a smart cookie");time.sleep(1)
+        print("woah you a secret one option arnt you a smart cookie");time:sleep(1)
         print("now as a simpleton bot i am im saddly to dumb to know what to do )= ");time.sleep(1)
         print("however i can tell you about a dev secret with this build of the program (build 5+) if you type dev-skip in the same menu you found me in ");time.sleep(1)
         print("it will stright away bring you to the restart option skipping having to wait through text and is a fun secret but saddly basicaly useless for non debug use ");time.sleep(1)
@@ -272,7 +283,7 @@ while runtime == 1:
         # debug commands you love to see it 
     try_again = input("would you like to run the program all over again just type yes or no ");time.sleep(1)
     if try_again == "no":
-        print("dang well i hope you enjoyed it and please check out the credit :P ");time.sleep(4)
+        print("dang well i hope you enjoyed it and please check out the credit :P ");time.sleep(2)
         #sys.exit is not perminate sense i do plan to add more stuff past first screen and will make a diffrent menu and options for future stuff 
         sys.exit()
     elif try_again == "yes":
