@@ -68,15 +68,22 @@ while runtime == 1:
             option += 1
         else:
             print("try again")
-    n3 = 0 
+    com = 0 
     answer = 0
     int(answer)
         # omg this took so long ): for something so simple
     if choice == ("1"):
-        n1 = int(input("select the first number "))
-        print("")
-        n2 = int(input("select your second number "))
-        answer = n1 * n2
+        com = 0
+        while com == 0:
+            n1 = input("select the first number ")
+            com +=1
+        while com == 1:
+            n2 = int(input("select your second number "))
+            if n2 == int(n2):
+                com += 1
+            else:
+                print("try again")
+        answer = (int(n1)) * (int(n2))
         print(answer); time.sleep(3)
         print("")
         print("welp thats it for this section try one of the other options :D")
