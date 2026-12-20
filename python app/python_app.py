@@ -80,6 +80,7 @@ while runtime == 1:
         print(answer); time.sleep(3)
         print("")
         print("welp thats it for this section try one of the other options :D")
+        
     #    this was super easy because its just print tho ill probaly add more story stuff  
     elif choice == ("2"):
         print("")
@@ -185,6 +186,7 @@ while runtime == 1:
         # very simple ball bounce/ now instead it is any word you want it to be :D 
         ball = 0
         bon = input("type what you want to bounce arund it can be a word or phrase ")
+        # i know this is bad but idc this is the only way i know how to do this :/
         while ball <= 3:
             print("",(bon),"------------------------------------------");time.sleep(0.1)
             print("-",(bon),"-----------------------------------------");time.sleep(0.1)
