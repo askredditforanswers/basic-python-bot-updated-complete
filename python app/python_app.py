@@ -1,6 +1,7 @@
 runtime = 1
 # dev is here so it already has the value on boot  
 dev = 0
+skip = 0
 while runtime == 1:
     import time
     import random
@@ -26,27 +27,37 @@ while runtime == 1:
             print("hello miss welcome to your program miss or if you a stranger haii welcome to dev-mode");time.sleep(0.8)
             dev += 1
             start += 1
+            skip == input("would you like to skip yes or no")
+            if skip == "yes":
+                skip += 1
+            else skip = 0
         else:
             print(" ")
             start += 1
         print("hello nice to meet you", name , "hope you enjoy this little test of my skill so far");time.sleep(1)
-    print("you are gonna get a choice on what you want to do");time.sleep(0.9)
-    print("")
-    print("1st, multiply two numbers ");time.sleep(0.9)
-    print("")
-    print("2nd i can tell you a story =P ");time.sleep(0.9)
-    print("")
-    print("3rd you can guess if its heads or tales");time.sleep(0.9)
-    print("")
-    print("4th you can make a list ");time.sleep(0.9)
-    print('')
-    print("5th you can view the credit :D ");time.sleep(0.9)
-    print(" ")
-    print("6th you can have a ball bounce around")
-    print(" ")
+    ol = 0
+    if skip == 1:
+        print("")
+    else:
+        print("you are gonna get a choice on what you want to do");time.sleep(0.9)
+        print("")
+        print("1st, multiply two numbers ");time.sleep(0.9)
+        print("")
+        print("2nd i can tell you a story =P ");time.sleep(0.9)
+        print("")
+        print("3rd you can guess if its heads or tales");time.sleep(0.9)
+        print("")
+        print("4th you can make a list ");time.sleep(0.9)
+        print('')
+        print("5th you can view the credit :D ");time.sleep(0.9)
+        print(" ")
+        print("6th you can have a ball bounce around")
+        print(" ")
     if dev == 1:
         print("dev tool 1: dev-skip")
         print("")
+        ol += 1
+        skip += 1
         # probaly not the best solution for making else not skip but it works and should not cause any promblems
     option = 1
     while option == 1:
@@ -291,7 +302,8 @@ while runtime == 1:
         print("anyway thank you for finding me very epic you now have +10 bragging points");time.sleep(1)
     elif choice == ("dev-skip"):
         print("")
-        # debug commands you love to see it 
+        # debug commands you love to see it
+        print(name, "your at the end here is your resultes")
     try_again = input("would you like to run the program all over again just type yes or no ");time.sleep(1)
     if try_again == "no":
         print("dang well i hope you enjoyed it and please check out the credit :P ");time.sleep(2)
