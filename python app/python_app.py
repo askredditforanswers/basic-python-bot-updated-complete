@@ -1,5 +1,5 @@
 runtime = 1
-# dev is 
+# dev is here so it already has the value on boot  
 dev = 0
 while runtime == 1:
     import time
@@ -15,12 +15,13 @@ while runtime == 1:
         name = input("hello welcome to my test application please state your name =p ")
         if name == (""):
             print("")
-            print("you have to put a name")
+            print("you have to put a name ")
             print("")
-        elif name == "no":
+        elif name == "no ":
             print(" ")
             print("gfys")
             print("")
+            print("i see you think your a wise guy ")
         elif name == "meow":
             print("hello miss welcome to your program miss or if you a stranger haii welcome to dev-mode");time.sleep(0.8)
             dev += 1
@@ -87,6 +88,7 @@ while runtime == 1:
         print(answer); time.sleep(3)
         print("")
         print("welp thats it for this section try one of the other options :D")
+        
     #    this was super easy because its just print tho ill probaly add more story stuff  
     elif choice == ("2"):
         print("")
@@ -101,6 +103,7 @@ while runtime == 1:
         print("and trees were wiped out by human so the robot could only wonder what we were truely like");time.sleep(2.5)
         print("")
     # option 3 has been the most chalenging in the sense that i havint looked anything up its my brain only but this has taken the longest - probaly the 2nd build
+    # holy shit this is so hard i wanna kill my self i cant figure out how to make sure it is an intiger and no letters it 3:58 am on 12/20/26
     elif choice == ("3"):
         num = 0
         object1 = "you shouldit see this"
@@ -165,7 +168,7 @@ while runtime == 1:
                 print(l_name," -made by ", name)
                 print("")
                 this_list = [l1,"",l2,"",l3,"",l4,"",l5]
-                print(this_list); time.sleep(5)
+                print(this_list);time.sleep(5)
                 l_val += 1
             elif l_ori == ("2"):
                 print(l_name, " made by " ,name )
@@ -174,7 +177,7 @@ while runtime == 1:
                 print(l2)
                 print(l3)
                 print(l4)
-                print(l5) ;time.sleep(5)
+                print(l5);time.sleep(5)
                 l_val += 1
         #option 5 litterly just credits :P
     elif choice == ("5"):
@@ -192,6 +195,7 @@ while runtime == 1:
         # very simple ball bounce/ now instead it is any word you want it to be :D 
         ball = 0
         bon = input("type what you want to bounce arund it can be a word or phrase ")
+        # i know this is bad but idc this is the only way i know how to do this :/
         while ball <= 3:
             print("",(bon),"------------------------------------------");time.sleep(0.1)
             print("-",(bon),"-----------------------------------------");time.sleep(0.1)
